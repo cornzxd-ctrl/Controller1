@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Global "qq" design tokens (defaults) */
+  --qq-screen: #f5f6f7;
+  --qq-surface: #ffffff;
+  --qq-text: #111827;
+  --qq-muted: #6b7280;
+  --qq-accent: #2563eb;
+
+  --qq-radius: 16px;
+  --qq-pad: 16px;
+  --qq-font: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --qq-base: 16px;
+  --qq-hscale: 1.2;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--qq-screen);
+  color: var(--qq-text);
+  font-family: var(--qq-font);
+  font-size: var(--qq-base);
+}
